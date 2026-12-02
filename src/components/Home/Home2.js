@@ -105,7 +105,7 @@ function Home2() {
                 </a>
               </li>
               <li className="social-icons">
-                <a href="https://www.youtube.com/@NicesTechWorld" target="_blank" rel="noreferrer" className="icon-colour home-social-icons" aria-label="YouTube">
+                <a href="https://www.youtube.com/@EuniceAdediran" target="_blank" rel="noreferrer" className="icon-colour home-social-icons" aria-label="YouTube">
                   <FaYoutube />
                 </a>
               </li>
