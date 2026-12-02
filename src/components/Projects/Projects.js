@@ -18,7 +18,7 @@ const projects = [
     impact:
       "Shows my ability to combine cloud provisioning, configuration management, and security-aware delivery.",
     tags: ["Terraform", "Ansible", "Vault", "DigitalOcean"],
-    ghLink: "https://github.com/Eunice-js/terrafrom-DO",
+    ghLink: "https://github.com/Eunice2000/terrafrom-DO",
   },
   {
     imgPath: cloudformation,

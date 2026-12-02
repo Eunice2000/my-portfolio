@@ -17,7 +17,7 @@ function Footer() {
           <h3>Designed and Developed by Adediran Eunice</h3>
         </Col>
         <Col md="4" className="footer-copywright">
-          <h3>Copyright © {year} Eunice-js</h3>
+          <h3>Copyright © {year} EuniceExplains</h3>
         </Col>
         <Col md="4" className="footer-body">
           <ul className="footer-icons">
@@ -63,7 +63,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.youtube.com/@NicesTechWorld"
+                href="https://www.youtube.com/@EuniceAdediran"
                 style={{ color: "white" }}
                 target="_blank"
                 rel="noopener noreferrer"

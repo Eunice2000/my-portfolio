@@ -2,7 +2,7 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { FaYoutube } from "react-icons/fa";
 
-const channelUrl = "https://www.youtube.com/@NicesTechWorld";
+const channelUrl = "https://www.youtube.com/@EuniceAdediran";
 const featuredVideoUrl = "https://www.youtube.com/watch?v=N9AIDl_EGFo&t=200s";
 
 function YouTube() {
@@ -43,7 +43,9 @@ function YouTube() {
               <iframe
                 src="https://www.youtube.com/embed/N9AIDl_EGFo?start=200&rel=0"
                 title="Nices Tech World featured DevOps tutorial"
+                frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               />
             </div>
