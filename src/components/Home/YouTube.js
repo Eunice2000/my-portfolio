@@ -11,7 +11,7 @@ function YouTube() {
       <Container>
         <Row className="align-items-center youtube-grid">
           <Col lg={5}>
-            <p className="eyebrow">Nices Tech World</p>
+            <p className="eyebrow">Eunice Explains</p>
             <h2>Watch my featured DevOps tutorial.</h2>
             <p>
               I also share practical technology content on YouTube, from cloud
@@ -42,7 +42,7 @@ function YouTube() {
             <div className="youtube-player-shell">
               <iframe
                 src="https://www.youtube.com/embed/N9AIDl_EGFo?start=200&rel=0"
-                title="Nices Tech World featured DevOps tutorial"
+                title="Eunice Explains featured DevOps tutorial"
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
